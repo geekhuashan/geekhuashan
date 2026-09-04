@@ -47,16 +47,22 @@
 </td>
 </tr>
 <tr>
-<td colspan="2" valign="top">
+<td width="50%" valign="top">
 <h3>🌱 Flomo → Obsidian</h3>
 <p>在社区项目的基础上，继续改进笔记同步、附件整理和使用体验。</p>
 <p><sub>知识管理 · 社区项目的 Fork</sub></p>
 <p><a href="https://github.com/geekhuashan/flomo-to-obsidian">查看项目 →</a></p>
 </td>
+<td width="50%" valign="top">
+<h3>🎧 Folder → Podcast</h3>
+<p>把本地音频文件夹整理成播客 RSS，在喜欢的播客应用里订阅和收听。</p>
+<p><sub>音频学习 · TypeScript · 社区项目的 Fork</sub></p>
+<p><a href="https://github.com/geekhuashan/folder2podcast">查看项目 →</a></p>
+</td>
 </tr>
 </table>
 
-<sub>这些尝试也站在社区的肩膀上：Bob 词卡由 <a href="https://github.com/robbinhan/bob-anki">robbinhan/bob-anki</a> 派生；Flomo 插件基于 <a href="https://github.com/jia6y/flomo-to-obsidian">jia6y/flomo-to-obsidian</a>。具体来源与致谢见各项目说明。</sub>
+<sub>这些尝试也站在社区的肩膀上：Bob 词卡由 <a href="https://github.com/robbinhan/bob-anki">robbinhan/bob-anki</a> 派生；Flomo 插件基于 <a href="https://github.com/jia6y/flomo-to-obsidian">jia6y/flomo-to-obsidian</a>；Folder2Podcast 来自 <a href="https://github.com/yaotutu/folder2podcast">yaotutu/folder2podcast</a>。具体来源与致谢见各项目说明。</sub>
 
 ### 慢慢学，持续做
 
