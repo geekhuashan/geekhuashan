@@ -8,6 +8,8 @@
 
 | 项目 | 解决的问题与开发工作 |
 | --- | --- |
+| [Sovereign AI Memory](https://github.com/geekhuashan/sovereign-ai-memory) | 跨 Codex、Claude Code 与 Grok CLI 检索本地会话，导出带引用的 Markdown 上下文。Python CLI、SQLite FTS5，当前为 v0.1.0 Alpha；提供合成演示和安装包。 |
+| [一手一懂 · 围棋练习室](https://github.com/geekhuashan/go-coach) | 初学者做题与 9 / 19 路对弈，支持可选 KataGo 和中文 AI 讲解。规则反馈与模型解释分开。 |
 | [Get → Obsidian](https://github.com/geekhuashan/get-to-obsidian) | 让笔记与附件在不同工具之间迁移。包括 Obsidian 插件、导入与同步、附件处理、设置与发布。 |
 | [Bob 上下文词卡](https://github.com/geekhuashan/bob-context-anki) | 为词汇保留原句与使用场景。包括 Bob 插件、词汇选择、上下文处理和 AnkiConnect 集成。 |
 | [Flomo → Obsidian](https://github.com/geekhuashan/flomo-to-obsidian) | 让随手记录进入长期知识库。在社区项目基础上改进同步、附件与使用体验。 |
@@ -22,7 +24,7 @@ Bob 词卡由 [robbinhan/bob-anki](https://github.com/robbinhan/bob-anki) 派生
 | Web 应用 | 持续维护基于 Next.js / React 的[个人站点](https://www.geekhuashan.com)，并开发自用的学习应用。 |
 | AI Agent | [从零搭一个最小 Agent](https://www.geekhuashan.com/blog/minimal-agent-tool-use)，理解模型、工具 Schema 和上下文怎样组成执行过程。 |
 | 跨设备工具 | [远程打字遥控器](https://www.geekhuashan.com/blog/remote-text-injector)，从交互需求走到服务、系统接口和运行维护。 |
-| 知识工具 | 开发笔记插件，也探索在本地整理 AI 历史、检索记录和复用上下文。自用实现与个人数据保持私有。 |
+| 知识工具 | 开发笔记插件，并公开本地 AI 会话检索的通用核心；个人资料、运行配置和自用集成保持私有。 |
 
 ## 我关注完整的开发过程
 

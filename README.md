@@ -39,18 +39,35 @@
 
 | 能力 | 可以查看的实践 |
 | --- | --- |
+| **跨 AI 对话检索与上下文** | 从本地会话找回讨论，把带出处的背景交给下一次工作：[Sovereign AI Memory](https://github.com/geekhuashan/sovereign-ai-memory)（Alpha） |
 | **AI Agent 与工作流集成** | 把工具调用、任务调度与内容处理串起来：[个人 AI 自动化系统的阶段实践](https://www.geekhuashan.com/blog/openclaw-personal-ai-automation) |
 | **理解并实现 Agent 的基本结构** | 从小例子理解模型、工具和上下文怎样配合：[从零搭一个最小 Agent](https://www.geekhuashan.com/blog/minimal-agent-tool-use) |
 | **科学与工程问题的数字化** | 梳理硬件、数据和决策之间的关系：[实验室自动化的三层楼](https://www.geekhuashan.com/blog/lab-automation-ai-layer) |
 | **完整应用与跨设备工具** | 从使用障碍出发，设计交互、服务和运行方式：[远程打字遥控器](https://www.geekhuashan.com/blog/remote-text-injector) |
 | **知识与内容系统** | 把笔记、文章和个人作品组织成持续更新的站点：[原子比特之间](https://www.geekhuashan.com) |
-| **插件开发与社区协作** | 数据导入、上下文词卡、同步与 RSS：下面四个公开仓库 |
+| **插件开发与社区协作** | 数据导入、上下文词卡、同步与 RSS：见下方项目与来源说明 |
 
 科研方向公开展示通用方法与已发布文章；具体工作项目、原始数据和内部实现保持私有。
 
 ### 公开的软件项目
 
+目前重点打磨跨 AI 的本地记忆检索，同时继续维护笔记迁移、英语词卡与围棋练习工具。
+
 <table>
+<tr>
+<td width="50%" valign="top">
+<h3>🧠 Sovereign AI Memory</h3>
+<p>在 Codex、Claude Code 与 Grok CLI 的本地对话中找回讨论，生成带来源引用的 Markdown 上下文。</p>
+<p><sub>Python CLI · SQLite 全文检索 · 本地优先 · v0.1.0 Alpha</sub></p>
+<p><a href="https://github.com/geekhuashan/sovereign-ai-memory">查看源码 →</a> · <a href="https://github.com/geekhuashan/sovereign-ai-memory/releases/tag/v0.1.0">安装与版本</a></p>
+</td>
+<td width="50%" valign="top">
+<h3>⚫ 一手一懂 · 围棋练习室</h3>
+<p>面向初学者的中文围棋练习工具，把做题、对弈和可选的 AI 讲解放在同一个界面。</p>
+<p><sub>围棋学习 · 9 / 19 路棋盘 · 可选 KataGo</sub></p>
+<p><a href="https://github.com/geekhuashan/go-coach">查看源码 →</a></p>
+</td>
+</tr>
 <tr>
 <td width="50%" valign="top">
 <h3>📓 Get 笔记 → Obsidian</h3>
@@ -92,7 +109,7 @@
 
 ### 继续学习，也继续做
 
-持续改进已经在使用的工具，补充机器学习与 AI4Science 的基础，练习英语，也把有用的经验写下来。
+继续打磨本地 AI 记忆的来源追溯与检索体验，改进已经在使用的笔记和学习工具；同时补充机器学习与 AI4Science 的基础，练习英语，把有用的经验写下来。
 
 我希望这里慢慢成为一份能看见过程的实践记录：做了什么，为什么这样做，哪里还可以更好。
 
