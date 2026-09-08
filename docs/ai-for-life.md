@@ -11,7 +11,7 @@
 | 个人 AI 助手 | 连接模型、工具调用、定时任务与内容处理，逐步形成自己的自动化系统。<br>[个人 AI 自动化系统的阶段实践](https://www.geekhuashan.com/blog/openclaw-personal-ai-automation) |
 | AI 对话接续 | 找回不同 CLI 中的讨论，再整理成带出处的上下文。<br>[Sovereign AI Memory](https://github.com/geekhuashan/sovereign-ai-memory)（Alpha，关键词检索） |
 | 兴趣学习 | 将围棋做题、对弈和讲解放进一个练习界面。<br>[一手一懂](https://github.com/geekhuashan/go-coach) |
-| 知识整理 | 把随手记录的笔记与附件带回 Obsidian，让内容可以继续检索、链接和复用。<br>[Get → Obsidian](https://github.com/geekhuashan/get-to-obsidian) · [Flomo → Obsidian](https://github.com/geekhuashan/flomo-to-obsidian) |
+| 知识整理 | 把随手记录的笔记与附件带回 Obsidian，让内容可以继续检索、链接和复用。<br>[Get → Obsidian](https://github.com/geekhuashan/get-to-obsidian) |
 | 英语学习 | 让词汇留在原句中，把阅读中遇到的问题接到复习流程。也在维护自己的英语训练应用。<br>[Bob 上下文词卡](https://github.com/geekhuashan/bob-context-anki) |
 | 音频学习 | 把已有音频整理成 RSS 订阅，在播客客户端中收听。<br>[Folder2Podcast Fork](https://github.com/geekhuashan/folder2podcast) |
 | 内容与个人站点 | 持续整理文章、开发过程与学习记录，让零散实践有可以回看的入口。<br>[原子比特之间](https://www.geekhuashan.com) |

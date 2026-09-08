@@ -82,23 +82,11 @@
 <p><a href="https://github.com/geekhuashan/bob-context-anki">查看源码 →</a></p>
 </td>
 </tr>
-<tr>
-<td width="50%" valign="top">
-<h3>🌱 Flomo → Obsidian</h3>
-<p>在社区项目的基础上，继续改进笔记同步、附件整理和使用体验。</p>
-<p><sub>知识管理 · 社区项目的 Fork</sub></p>
-<p><a href="https://github.com/geekhuashan/flomo-to-obsidian">查看仓库 →</a></p>
-</td>
-<td width="50%" valign="top">
-<h3>🎧 Folder → Podcast</h3>
-<p>把本地音频文件夹整理成播客 RSS，在喜欢的播客应用里订阅和收听。</p>
-<p><sub>音频学习 · 社区项目的 Fork</sub></p>
-<p><a href="https://github.com/geekhuashan/folder2podcast">查看仓库 →</a></p>
-</td>
-</tr>
 </table>
 
-<sub>代码来源与致谢：Bob 词卡由 <a href="https://github.com/robbinhan/bob-anki">robbinhan/bob-anki</a> 派生；Flomo 插件基于 <a href="https://github.com/jia6y/flomo-to-obsidian">jia6y/flomo-to-obsidian</a>；Folder2Podcast 来自 <a href="https://github.com/yaotutu/folder2podcast">yaotutu/folder2podcast</a>。各仓库保留具体说明。</sub>
+另外也保留了 [Folder2Podcast](https://github.com/geekhuashan/folder2podcast) 的社区 Fork，用于探索本地音频到播客 RSS 的流程。
+
+<sub>代码来源与致谢：Bob 词卡由 <a href="https://github.com/robbinhan/bob-anki">robbinhan/bob-anki</a> 派生；Folder2Podcast 来自 <a href="https://github.com/yaotutu/folder2podcast">yaotutu/folder2podcast</a>。各仓库保留具体说明。</sub>
 
 ### 实践中使用的工具
 

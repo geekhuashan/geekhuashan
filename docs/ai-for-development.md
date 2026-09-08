@@ -12,10 +12,9 @@
 | [一手一懂 · 围棋练习室](https://github.com/geekhuashan/go-coach) | 初学者做题与 9 / 19 路对弈，支持可选 KataGo 和中文 AI 讲解。规则反馈与模型解释分开。 |
 | [Get → Obsidian](https://github.com/geekhuashan/get-to-obsidian) | 让笔记与附件在不同工具之间迁移。包括 Obsidian 插件、导入与同步、附件处理、设置与发布。 |
 | [Bob 上下文词卡](https://github.com/geekhuashan/bob-context-anki) | 为词汇保留原句与使用场景。包括 Bob 插件、词汇选择、上下文处理和 AnkiConnect 集成。 |
-| [Flomo → Obsidian](https://github.com/geekhuashan/flomo-to-obsidian) | 让随手记录进入长期知识库。在社区项目基础上改进同步、附件与使用体验。 |
 | [Folder2Podcast](https://github.com/geekhuashan/folder2podcast) | 为本地音频提供统一的订阅与收听入口。探索社区 Fork，理解文件目录到播客 RSS 的组织方式。 |
 
-Bob 词卡由 [robbinhan/bob-anki](https://github.com/robbinhan/bob-anki) 派生，Flomo 插件基于 [jia6y/flomo-to-obsidian](https://github.com/jia6y/flomo-to-obsidian)，Folder2Podcast 来自 [yaotutu/folder2podcast](https://github.com/yaotutu/folder2podcast)。具体来源与许可见各仓库。
+Bob 词卡由 [robbinhan/bob-anki](https://github.com/robbinhan/bob-anki) 派生，Folder2Podcast 来自 [yaotutu/folder2podcast](https://github.com/yaotutu/folder2podcast)。具体来源与许可见各仓库。
 
 ## 其他应用与工具实践
 
