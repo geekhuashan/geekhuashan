@@ -43,6 +43,7 @@
 | **AI Agent 与工作流集成** | 把工具调用、任务调度与内容处理串起来：[个人 AI 自动化系统的阶段实践](https://www.geekhuashan.com/blog/openclaw-personal-ai-automation) |
 | **理解并实现 Agent 的基本结构** | 从小例子理解模型、工具和上下文怎样配合：[从零搭一个最小 Agent](https://www.geekhuashan.com/blog/minimal-agent-tool-use) |
 | **科学与工程问题的数字化** | 梳理硬件、数据和决策之间的关系：[实验室自动化的三层楼](https://www.geekhuashan.com/blog/lab-automation-ai-layer) |
+| **原生 Android 应用** | 从界面、同步到签名发布和应用内更新，独立做完并持续维护一款自己每天在用的阅读器：[ReedFlow](https://github.com/geekhuashan/reedflow)（Beta） |
 | **完整应用与跨设备工具** | 从使用障碍出发，设计交互、服务和运行方式：[远程打字遥控器](https://www.geekhuashan.com/blog/remote-text-injector) |
 | **知识与内容系统** | 把笔记、文章和个人作品组织成持续更新的站点：[原子比特之间](https://www.geekhuashan.com) |
 | **插件开发与社区协作** | 数据导入、上下文词卡、同步与 RSS：见下方项目与来源说明 |
@@ -51,9 +52,22 @@
 
 ### 公开的软件项目
 
-目前重点打磨跨 AI 的本地记忆检索，同时继续维护笔记迁移、英语词卡与围棋练习工具。
+最近在做 Android 原生 RSS 阅读器 ReedFlow，同时打磨跨 AI 的本地记忆检索，并继续维护笔记迁移、英语词卡与围棋练习工具。
 
 <table>
+<tr>
+<td colspan="2" valign="top">
+<h3>📰 ReedFlow · Android RSS 阅读器</h3>
+<p>在 Android 上一直没找到读起来舒服的 RSS 阅读器，就自己做了一款：受 Reeder 启发的安静排版，内置 Readwise Reader，星标文章顺手存进稍后读。</p>
+<p>
+  <img src="https://raw.githubusercontent.com/geekhuashan/reedflow/main/docs/screenshots/01-timeline.png" width="150" alt="ReedFlow 文章列表" />
+  <img src="https://raw.githubusercontent.com/geekhuashan/reedflow/main/docs/screenshots/02-reader.png" width="150" alt="ReedFlow 中文正文" />
+  <img src="https://raw.githubusercontent.com/geekhuashan/reedflow/main/docs/screenshots/03-reader-dark.png" width="150" alt="ReedFlow 深色正文" />
+</p>
+<p><sub>Kotlin · Jetpack Compose · Miniflux / Feedbin / Inoreader / Readwise · Beta</sub></p>
+<p><a href="https://github.com/geekhuashan/reedflow">查看源码 →</a> · <a href="https://github.com/geekhuashan/reedflow/releases/latest">下载 APK</a></p>
+</td>
+</tr>
 <tr>
 <td width="50%" valign="top">
 <h3>🧠 Sovereign AI Memory</h3>
@@ -91,13 +105,13 @@
 ### 实践中使用的工具
 
 - **数据与分析**：Python、pandas、NumPy、Jupyter、OpenCV、交互可视化。
-- **应用与接口**：TypeScript / JavaScript、React、Next.js、FastAPI。
+- **应用与接口**：TypeScript / JavaScript、React、Next.js、FastAPI，Android 原生用 Kotlin 与 Jetpack Compose。
 - **交付与协作**：Git、Docker、命令行、自动化脚本与 AI 编程工具。
 - **知识与学习**：Obsidian、Anki、RSS，以及持续整理的学习笔记。
 
 ### 继续学习，也继续做
 
-继续打磨本地 AI 记忆的来源追溯与检索体验，改进已经在使用的笔记和学习工具；同时补充机器学习与 AI4Science 的基础，练习英语，把有用的经验写下来。
+继续打磨 ReedFlow 的阅读体验和本地 AI 记忆的来源追溯，改进已经在使用的笔记和学习工具；同时补充机器学习与 AI4Science 的基础，练习英语，把有用的经验写下来。
 
 我希望这里慢慢成为一份能看见过程的实践记录：做了什么，为什么这样做，哪里还可以更好。
 
