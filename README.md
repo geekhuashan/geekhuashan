@@ -42,15 +42,21 @@
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
+<td colspan="2" valign="top">
+<p><strong>⚫ <a href="https://github.com/geekhuashan/go-coach">一手一懂 · Go Coach</a> · 给初学者的中文围棋练习室</strong></p>
+<p>白棋救了左边，黑棋下一手下在哪儿？点图打开试玩，选第 4 关「双打吃」，试着在 D9 落子。白棋会自己应手，你来找出右边白子最后一口气。</p>
+<p align="center">
+  <a href="https://geekhuashan.github.io/go-coach/"><img src="https://raw.githubusercontent.com/geekhuashan/go-coach/main/docs/double-atari.png" width="640" alt="一手一懂第 4 关，白棋应在 B9，轮到黑棋。Open the no-login demo to try a double atari." /></a>
+</p>
+<p>从数气到征吃，35 道原创题可以直接试玩。登录后可跨设备接着练，或在 9 路和 19 路棋盘上试试六档真人风格陪练。KataGo 陪练和深度分析用自己的设备计算。</p>
+<p><strong><a href="https://go.huashan.app/">在线练习 · go.huashan.app</a></strong> · <a href="https://geekhuashan.github.io/go-coach/">免登录试玩</a> · <a href="https://github.com/geekhuashan/go-coach/blob/main/README.en.md">English guide</a></p>
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
 <p><strong>🧠 <a href="https://github.com/geekhuashan/sovereign-ai-memory">Sovereign AI Memory</a></strong></p>
 <p>在 Codex、Claude Code、Grok 之间换着用，讨论过的决定散在各处。它在本机检索这些对话，导出带出处的上下文，交给下一次工作。</p>
 <p><sub>Python CLI · SQLite 全文检索 · 本地优先 · v0.1.0 Alpha</sub></p>
-</td>
-<td width="50%" valign="top">
-<p><strong>⚫ <a href="https://github.com/geekhuashan/go-coach">一手一懂</a> · 围棋练习室</strong></p>
-<p>刚学围棋时，做题、下棋和弄懂“为什么错”常常分在不同地方。这里把它们放在同一个棋盘旁：每一步都给出对错、原因和棋盘标记，KataGo 和 AI 讲解可选。</p>
-<p><sub>Python · 网页 · 9 / 19 路 · 可选 KataGo</sub></p>
 </td>
 </tr>
 <tr>
@@ -98,7 +104,8 @@
 Formulation chemist by training (MSc, Applied Chemistry). I work in a high-throughput lab on surfactants, emulsions, defoamers, stability studies and DOE, and have taken part in lab automation projects (user requirements, vendor collaboration and validation). My focus is where **chemistry, lab automation, AI and software** meet. I also build software with AI coding assistants: I define the problem, make the design calls, test, and ship.
 
 - **[ReedFlow](https://github.com/geekhuashan/reedflow)**: a calm, Reeder-inspired RSS reader for Android with Readwise Reader built in.
+- **[Go Coach](https://github.com/geekhuashan/go-coach/blob/main/README.en.md)** helps beginners learn Go one move at a time. [Try 35 puzzles in Chinese](https://geekhuashan.github.io/go-coach/) without an account or [sign in on the web](https://go.huashan.app/) to sync progress and practice with KataGo on your device.
 - **[Sovereign AI Memory](https://github.com/geekhuashan/sovereign-ai-memory)**: local search with cited context across Codex, Claude Code and Grok conversations.
-- **[go-coach](https://github.com/geekhuashan/go-coach)**, **[Get → Obsidian](https://github.com/geekhuashan/get-to-obsidian)**, **[Voice Bridge](https://github.com/geekhuashan/voice-bridge)**: a Go practice room, a note importer, and phone-to-Mac dictation.
+- **[Get → Obsidian](https://github.com/geekhuashan/get-to-obsidian)** imports notes, and **[Voice Bridge](https://github.com/geekhuashan/voice-bridge)** brings phone dictation to a Mac.
 
 Work projects and data stay private. I write about [DOE mixture design](https://www.geekhuashan.com/blog/doe-mixture-design), [lab automation](https://www.geekhuashan.com/blog/lab-automation-ai-layer) and AI tools at [geekhuashan.com](https://www.geekhuashan.com), mostly in both Chinese and English.
