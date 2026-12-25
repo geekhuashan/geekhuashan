@@ -37,9 +37,4 @@ Bob 词卡由 [robbinhan/bob-anki](https://github.com/robbinhan/bob-anki) 派生
 
 常用工具包括 Python、TypeScript / JavaScript、React、Next.js、FastAPI、Kotlin 与 Jetpack Compose（Android）、Git、Docker 和命令行。具体技术栈以各项目的代码和说明为准。
 
-## 早期实践存档
-
-- [定制 Hugo 主题](https://github.com/geekhuashan/geekhuashan-hugo-theme)：个人站点的样式与内容呈现探索，已归档。
-- [Hugo GA4 Pageviews](https://github.com/geekhuashan/hugo-ga4-pageviews)：基于 Cloudflare Workers 的页面访问量接口，已归档。
-
-这些存档保留了不同阶段的尝试；正在展示和维护的方向以主页为准。
+正在展示和维护的方向以主页为准。
