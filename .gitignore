@@ -1,0 +1,10 @@
+# Local configuration and runtime data
+.env
+.env.*
+!.env.example
+.private/
+*.key
+*.p12
+*.sqlite*
+__pycache__/
+.DS_Store
